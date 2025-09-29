@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IEEE Student Branch</title>
+  <link rel="stylesheet" href="attractive.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container inner">
+      <a class="brand" href="index.html">
+        <span class="logo"></span>
+        <span>IEEE Student Branch</span>
+      </a>
+      <nav aria-label="Primary">
+        <a class="active" href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="upload.html">Upload</a>
+        <a href="events.html">Events</a>
+        <a href="notifications.html">Notifications</a>
+      </nav>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button class="btn outline" data-theme-toggle aria-label="Toggle theme">Theme</button>
+        <button class="btn outline menu-toggle" data-menu-toggle aria-expanded="false">Menu</button>
+      </div>
+    </div>
+    <div class="mobile-menu" data-mobile-menu hidden>
+      <a class="active" href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="upload.html">Upload</a>
+      <a href="events.html">Events</a>
+      <a href="notifications.html">Notifications</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="section">
+    <div class="container hero">
+      <div>
+        <span class="badge">IEEE @ SMVITM</span>
+        <h1>Welcome to the IEEE Student Branch</h1>
+        <p class="muted">Stay updated with events, upload details, and get notifications — all in one portal.</p>
+        <div class="cta">
+          <a class="btn" href="events.html">Explore Events</a>
+          <a class="btn outline" href="login.html">Member Login</a>
+        </div>
+        <div class="stats" style="margin-top:18px">
+          <div class="stat reveal"><div class="num">30+</div><div class="lbl">Annual Events</div></div>
+          <div class="stat reveal"><div class="num">1k+</div><div class="lbl">Members</div></div>
+          <div class="stat reveal"><div class="num">50+</div><div class="lbl">Mentors</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <<!-- Quick Features -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>What you can do</h2>
+      <p class="muted">Everything you need, streamlined.</p>
+    </div>
+
+    <div class="grid grid-3">
+      <!-- Card linking to Events -->
+      <a class="card feature reveal" href="events.html" role="button" aria-label="See Events">
+        <div class="icon">📅</div>
+        <h3>See Events</h3>
+        <p>Browse upcoming workshops, talks, and hackathons.</p>
+      </a>
+
+      <!-- Card linking to Upload -->
+      <a class="card feature reveal" href="upload.html" role="button" aria-label="Upload Details">
+        <div class="icon">⬆️</div>
+        <h3>Upload Details</h3>
+        <p>Admins can add event info, photos, and updates.</p>
+      </a>
+
+      <!-- Card linking to Notifications -->
+      <a class="card feature reveal" href="notifications.html" role="button" aria-label="Get Notifications">
+        <div class="icon">🔔</div>
+        <h3>Get Notifications</h3>
+        <p>Stay on top of reminders and new announcements.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="cols">
+        <div>
+          <div class="brand"><span class="logo"></span><span>IEEE Student Branch</span></div>
+          <p class="muted">SMVITM,Bantakal • Karnataka</p>
+        </div>
+        <div>
+          <strong>Explore</strong><br>
+          <a href="events.html">Events</a><br>
+          <a href="notifications.html">Notifications</a>
+        </div>
+        <div>
+          <strong>Connect</strong><br>
+          <a href="#">Instagram</a><br>
+          <a href="#">LinkedIn</a>
+        </div>
+        <div>
+          <strong>Contact</strong><br>
+          <a href="mailto:info@example.com">ieee@sode-edu.in</a>
+          <small>© 2025 IEEE SB</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="enhancements.js" defer></script>
+</body>
+</html>

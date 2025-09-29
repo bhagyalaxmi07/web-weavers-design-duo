@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Notifications | IEEE Student Branch</title>
+  <link rel="stylesheet" href="attractive.css"/>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container inner">
+      <a class="brand" href="index.html"><span class="logo"></span><span>IEEE Student Branch</span></a>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="upload.html">Upload</a>
+        <a href="events.html">Events</a>
+        <a class="active" href="notifications.html">Notifications</a>
+      </nav>
+      <div>
+        <button class="btn outline" data-theme-toggle>Theme</button>
+        <button class="btn outline menu-toggle" data-menu-toggle aria-expanded="false">Menu</button>
+      </div>
+    </div>
+    <div class="mobile-menu" data-mobile-menu hidden>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="upload.html">Upload</a>
+      <a href="events.html">Events</a>
+      <a class="active" href="notifications.html">Notifications</a>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="card reveal">
+        <h2>Notifications</h2>
+        <ul class="stack">
+          <li class="card" style="border-left:6px solid var(--brand)"><strong>📩 Event XYZ</strong> uploaded — check details!</li>
+          <li class="card" style="border-left:6px solid var(--accent)"><strong>⏰ Reminder:</strong> Workshop tomorrow at 4 PM.</li>
+          <li class="card" style="border-left:6px solid var(--brand-2)"><strong>🆕 Update:</strong> New mentors added to AI SIG.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><small>© 2025 IEEE Student Branch</small></div></footer>
+  <script src="enhancements.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Login | IEEE Student Branch</title>
+  <link rel="stylesheet" href="attractive.css"/>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container inner">
+      <a class="brand" href="index.html"><span class="logo"></span><span>IEEE Student Branch</span></a>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a class="active" href="login.html">Login</a>
+        <a href="upload.html">Upload</a>
+        <a href="events.html">Events</a>
+        <a href="notifications.html">Notifications</a>
+      </nav>
+      <div>
+        <button class="btn outline" data-theme-toggle>Theme</button>
+        <button class="btn outline menu-toggle" data-menu-toggle aria-expanded="false">Menu</button>
+      </div>
+    </div>
+    <div class="mobile-menu" data-mobile-menu hidden>
+      <a href="index.html">Home</a>
+      <a class="active" href="login.html">Login</a>
+      <a href="upload.html">Upload</a>
+      <a href="events.html">Events</a>
+      <a href="notifications.html">Notifications</a>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container" style="max-width:520px">
+      <div class="card reveal">
+        <h2>Member Login</h2>
+        <p class="muted">Use your IEEE ID or email to sign in.</p>
+        <form class="stack" action="#" method="post" novalidate>
+          <label for="email">IEEE ID / Email</label>
+          <input id="email" class="input" type="text" placeholder="ex: abcd@ieee.org" required>
+          <label for="pass">Password</label>
+          <input id="pass" class="input" type="password" placeholder="••••••••" required>
+          <button class="btn" type="submit">Login</button>
+          <button class="btn outline" type="button">Forgot Password?</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><small>© 2025 IEEE Student Branch</small></div></footer>
+  <script src="enhancements.js" defer></script>
+</body>
+</html>

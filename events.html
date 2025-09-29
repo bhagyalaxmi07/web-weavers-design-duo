@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Events | IEEE Student Branch</title>
+  <link rel="stylesheet" href="attractive.css"/>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container inner">
+      <a class="brand" href="index.html"><span class="logo"></span><span>IEEE Student Branch</span></a>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="upload.html">Upload</a>
+        <a class="active" href="events.html">Events</a>
+        <a href="notifications.html">Notifications</a>
+      </nav>
+      <div>
+        <button class="btn outline" data-theme-toggle>Theme</button>
+        <button class="btn outline menu-toggle" data-menu-toggle aria-expanded="false">Menu</button>
+      </div>
+    </div>
+    <div class="mobile-menu" data-mobile-menu hidden>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="upload.html">Upload</a>
+      <a class="active" href="events.html">Events</a>
+      <a href="notifications.html">Notifications</a>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Upcoming Events</h2>
+        <a class="btn ghost" href="#">View all →</a>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Sample card -->
+        <article class="card reveal">
+          <h3>Intro to Edge AI</h3>
+          <p class="muted">Date: 2025-10-05 • Venue: Auditorium</p>
+          <p>Hands-on with TinyML and embedded deployments.</p>
+        </article>
+
+        <article class="card reveal">
+          <h3>Web Security 101</h3>
+          <p class="muted">Date: 2025-11-09 • Venue: CSE LH-2</p>
+          <p>Threat models, OWASP basics, and demos.</p>
+        </article>
+
+        <article class="card reveal">
+          <h3>Hackathon: Build for Good</h3>
+          <p class="muted">Date: 2025-12-12 • Venue: Main Hall</p>
+          <p>48 hours to create impact-driven prototypes.</p>
+        </article>
+      </div>
+
+      <div class="section-head" style="margin-top:28px">
+        <h2>Recent Highlights</h2>
+        <p class="muted">Catch up on what you missed.</p>
+      </div>
+      <div class="timeline">
+        <article class="event reveal">
+          <h3>AI for Health — Sep 12</h3>
+          <p class="muted">Talk + demo session with alumni speakers.</p>
+        </article>
+        <article class="event reveal">
+          <h3>Intro to ROS — Aug 27</h3>
+          <p class="muted">Robotics stack walkthrough and hands-on lab.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><small>© 2025 IEEE Student Branch</small></div></footer>
+  <script src="enhancements.js" defer></script>
+</body>
+</html>

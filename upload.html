@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Upload Event | IEEE Student Branch</title>
+  <link rel="stylesheet" href="attractive.css"/>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container inner">
+      <a class="brand" href="index.html"><span class="logo"></span><span>IEEE Student Branch</span></a>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a class="active" href="upload.html">Upload</a>
+        <a href="events.html">Events</a>
+        <a href="notifications.html">Notifications</a>
+      </nav>
+      <div>
+        <button class="btn outline" data-theme-toggle>Theme</button>
+        <button class="btn outline menu-toggle" data-menu-toggle aria-expanded="false">Menu</button>
+      </div>
+    </div>
+    <div class="mobile-menu" data-mobile-menu hidden>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a class="active" href="upload.html">Upload</a>
+      <a href="events.html">Events</a>
+      <a href="notifications.html">Notifications</a>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container" style="max-width:720px">
+      <div class="card reveal">
+        <h2>Branch Admin — Upload Event</h2>
+        <form class="stack" action="#" method="post" enctype="multipart/form-data">
+          <label for="title">Event Title</label>
+          <input id="title" class="input" type="text" placeholder="e.g., Intro to Edge AI" required>
+          <label for="date">Date</label>
+          <input id="date" class="input" type="date" required>
+          <label for="venue">Venue</label>
+          <input id="venue" class="input" type="text" placeholder="Auditorium / LH-101" required>
+          <label for="desc">Event Description</label>
+          <textarea id="desc" class="input" rows="4" placeholder="Short description..."></textarea>
+          <label for="photos">Upload Photos</label>
+          <input id="photos" class="input" type="file" accept="image/*" multiple>
+          <div id="preview" class="gallery" style="margin-top:10px"></div>
+          <button class="btn" type="submit">Upload Event</button>
+          <button class="btn outline" type="reset">Reset</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><small>© 2025 IEEE Student Branch</small></div></footer>
+
+  <script src="enhancements.js" defer></script>
+  <script>
+    // Optional inline enhancement: image previews
+    const input = document.getElementById('photos');
+    const preview = document.getElementById('preview');
+    if(input && preview){
+      input.addEventListener('change', () => {
+        preview.innerHTML = '';
+        [...input.files].slice(0,9).forEach(file => {
+          const img = document.createElement('img');
+          img.alt = file.name;
+          img.src = URL.createObjectURL(file);
+          preview.appendChild(img);
+        });
+      });
+    }
+  </script>
+</body>
+</html>
